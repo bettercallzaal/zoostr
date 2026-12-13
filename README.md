@@ -51,3 +51,7 @@ Next.js 15 (App Router) · React 19 · Tailwind CSS v3 · Boostr API · Neynar A
 ---
 
 *A Sparkz launch by ZAO · Co-built with Boostr · [trysparkz.com](https://trysparkz.com)*
+
+## Credits
+
+- Logo: Spark Disc by anisa27, winner of the Zoostr logo bounty on poidh (Base, bounty 1568, claim 9991): https://poidh.xyz/base/bounty/1568. File: `public/brand/zoostr-spark-disc-1024.png`, SHA-256 9616feddb79cec83c2dd66fd0433cf679ef9dcd94d378312f1288c2eb2a484b3. An AI agent assisted, as disclosed in the claim.
